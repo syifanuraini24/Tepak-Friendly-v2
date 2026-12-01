@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Tepak Friendly — Komunitas Badminton & Mabar Bandung</title>
+    <meta name="description"
+        content="Komunitas badminton Tepak Friendly di Bandung. Main bareng (mabar), teman baru, friendly match, dan agenda komunitas seru." />
+
+    <!-- Open Graph / WhatsApp & Instagram Link Preview -->
+    <meta property="og:title" content="Tepak Friendly — Mabar Badminton Bandung" />
+    <meta property="og:description"
+        content="Play • Connect • Repeat. Cek jadwal mabar terdekat, sisa slot, dan daftar langsung dari HP." />
+    <meta property="og:type" content="website" />
+
+    <!-- Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            900: '#14241C',
+                            800: '#203A2C',
+                            700: '#1B4332',
+                        },
+                        sage: {
+                            200: '#D9E9D9',
+                            100: '#EDF5ED',
+                        },
+                        cream: {
+                            50: '#F5F5F0',
+                        },
+                        charcoal: {
+                            900: '#222222',
+                            500: '#5C635E',
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Optional config.js existing (jika menggunakan variabel API_URL global dari repo lama) -->
+    <script src="config.js" onerror="window.__NO_CONFIG__=true"></script>
+
+    <style>
+        body {
+            background-color: #F5F5F0;
+            color: #222222;
+            overflow-x: hidden;
+            padding-bottom: calc(78px + env(safe-area-inset-bottom));
+        }
+
+        @media (min-width: 768px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-sage-200 selection:text-forest-900">
+
+    <!-- A. HEADER / NAVIGATION -->
+    <header class="sticky top-0 z-30 h-14 bg-cream-50/95 backdrop-blur border-b border-forest-900/10">
+        <div class="max-w-5xl mx-auto h-full px-4 flex items-center justify-between">
+            <a href="#home" class="flex items-center gap-2.5 min-w-0">
+                <img src="logo.png" alt="Logo Tepak Friendly"
+                    class="w-8 h-8 rounded-full object-cover bg-forest-900 shrink-0"
+                    onerror="this.style.display='none'" />
+                <span class="font-display font-bold text-base sm:text-lg tracking-tight text-forest-900 truncate">
+                    Tepak Friendly
+                </span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-charcoal-500">
+                <a href="#home" class="hover:text-forest-900 transition">Home</a>
+                <a href="#mabar" class="hover:text-forest-900 transition">Mabar</a>
+                <a href="#jajanan" class="hover:text-forest-900 transition">Jajanan</a>
+                <a href="https://instagram.com/tepakfriendly" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 hover:text-forest-900 transition">
+                    Instagram <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+            </nav>
+
+            <a href="#mabar"
+                class="md:hidden inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-forest-900 text-white active:scale-[0.98]">
+                <span>Jadwal</span>
+                <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- B. HERO SECTION (Compact Mobile-First) -->
+    <section id="home" class="bg-forest-900 text-white">
+        <div class="max-w-5xl mx-auto px-4 py-8 sm:py-12">
+            <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-forest-800 text-sage-200 text-[11px] font-semibold tracking-wider uppercase mb-3">
+                <span>PLAY • CONNECT • REPEAT</span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-2xl sm:text-4xl leading-tight tracking-tight max-w-2xl">
+                Main bareng, bangun pertemanan, nikmati setiap rally di Bandung.
+            </h1>
+
+            <p class="mt-2.5 text-sm sm:text-base text-sage-200/90 max-w-xl leading-relaxed">
+                Komunitas badminton Tepak Friendly untuk sesi mabar, friendly match, dan keseruan di lapangan bersama
+                teman baru.
+            </p>
+
+            <div class="mt-5 flex flex-wrap items-center gap-3">
+                <a href="#mabar"
+                    class="inline-flex items-center justify-center gap-2 h-12 px-5 rounded-xl bg-sage-200 text-forest-900 font-display font-bold text-sm tracking-wide hover:bg-white transition active:scale-[0.99]">
+                    <span>LIHAT JADWAL MABAR</span>
+                    <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- C. UPCOMING MABAR (Core Section) -->
+    <section id="mabar" class="max-w-5xl mx-auto px-4 py-7 sm:py-10">
+        <div class="flex items-end justify-between gap-3 mb-4">
+            <div>
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-forest-700">Jadwal Terdekat</p>
+                <h2 class="font-display font-bold text-xl sm:text-2xl text-forest-900">Upcoming Mabar</h2>
+            </div>
+            <span id="session-count-badge" class="text-xs font-medium text-charcoal-500 tabular-nums">Memuat...</span>
+        </div>
+
+        <!-- Loading Skeleton -->
+        <div id="sessions-loading" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-white rounded-2xl p-4 border border-forest-900/10 animate-pulse space-y-3">
+                <div class="h-4 w-24 bg-sage-200/60 rounded-full"></div>
+                <div class="h-5 w-2/3 bg-cream-50 rounded"></div>
+                <div class="h-4 w-1/2 bg-cream-50 rounded"></div>
+                <div class="h-2.5 w-full bg-cream-50 rounded-full"></div>
+                <div class="h-11 w-full bg-cream-50 rounded-xl"></div>
+            </div>
+            <div class="hidden md:block bg-white rounded-2xl p-4 border border-forest-900/10 animate-pulse space-y-3">
+                <div class="h-4 w-24 bg-sage-200/60 rounded-full"></div>
+                <div class="h-5 w-2/3 bg-cream-50 rounded"></div>
+                <div class="h-4 w-1/2 bg-cream-50 rounded"></div>
+                <div class="h-2.5 w-full bg-cream-50 rounded-full"></div>
+                <div class="h-11 w-full bg-cream-50 rounded-xl"></div>
+            </div>
+        </div>
+
+        <!-- Error State -->
+        <div id="sessions-error" class="hidden bg-white rounded-2xl p-5 border border-red-200 text-center space-y-2">
+            <p class="font-display font-semibold text-forest-900">Gagal memuat jadwal mabar</p>
+            <p id="sessions-error-msg" class="text-sm text-charcoal-500">Periksa koneksi internet Anda lalu coba muat
+                ulang.</p>
+            <button type="button" onclick="initApp()"
+                class="mt-2 inline-flex items-center gap-1.5 h-10 px-4 rounded-xl bg-forest-900 text-white text-sm font-semibold">
+                <i data-lucide="rotate-ccw" class="w-4 h-4"></i> Coba Lagi
+            </button>
+        </div>
+
+        <!-- Empty State -->
+        <div id="sessions-empty"
+            class="hidden bg-white rounded-2xl p-6 border border-forest-900/10 text-center space-y-1.5">
+            <p class="font-display font-bold text-base text-forest-900">Belum ada jadwal mabar aktif</p>
+            <p class="text-sm text-charcoal-500">Pantau terus update jadwal terbaru di sini atau Instagram Tepak
+                Friendly.</p>
+        </div>
+
+        <!-- Sessions Grid -->
+        <div id="sessions-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- G. JAJANAN / LAPAK KOMUNITAS -->
+    <section id="jajanan" class="max-w-5xl mx-auto px-4 py-6 sm:py-8 border-t border-forest-900/10">
+        <div class="flex items-end justify-between gap-3 mb-4">
+            <div>
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-forest-700">Lapak & Camilan</p>
+                <h2 class="font-display font-bold text-xl sm:text-2xl text-forest-900">Jajanan Mabar</h2>
+                <p class="text-sm text-charcoal-500 mt-0.5">Pesan camilan atau minuman untuk dinikmati di GOR.</p>
+            </div>
+        </div>
+
+        <div id="jajanan-empty" class="bg-white rounded-2xl p-5 border border-forest-900/10 text-sm text-charcoal-500">
+            Belum ada lapak jajanan yang aktif pada jadwal berjalan.
+        </div>
+        <div id="jajanan-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- E & F. COMMUNITY SECTION & STATS (Hanya tampil jika data asli tersedia) -->
+    <section id="community-section" class="max-w-5xl mx-auto px-4 py-6 sm:py-8 border-t border-forest-900/10">
+        <div class="mb-4">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-forest-700">Suasana Komunitas</p>
+            <h2 class="font-display font-bold text-xl sm:text-2xl text-forest-900">Tepak Friendly Bandung</h2>
+        </div>
+
+        <!-- Statistik otomatis muncul dari data riil backend bila > 0 -->
+        <div id="community-stats" class="hidden grid grid-cols-2 sm:grid-cols-3 gap-3 mb-4"></div>
+
+        <div class="bg-white rounded-2xl p-5 border border-forest-900/10 space-y-2">
+            <p class="font-display font-semibold text-base text-forest-900">Dari Lapangan Jadi Teman</p>
+            <p class="text-sm text-charcoal-500 leading-relaxed">
+                Setiap sesi dirancang agar semua pemain—baik pemula maupun yang sudah rutin main—bisa mendapatkan rotasi
+                game yang adil, seru, dan penuh keakraban di Bandung.
+            </p>
+        </div>
+    </section>
+
+    <!-- H. FOOTER -->
+    <footer class="bg-forest-900 text-white mt-8">
+        <div class="max-w-5xl mx-auto px-4 py-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+            <div class="space-y-1.5">
+                <div class="font-display font-bold text-lg">Tepak Friendly</div>
+                <p class="text-xs text-sage-200/80 max-w-sm">
+                    Komunitas badminton & mabar di Bandung. Play • Connect • Repeat.
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-4 text-sm text-sage-200">
+                <a href="#home" class="hover:text-white">Home</a>
+                <a href="#mabar" class="hover:text-white">Mabar</a>
+                <a href="#jajanan" class="hover:text-white">Jajanan</a>
+                <a href="https://instagram.com/tepakfriendly" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-white">Instagram</a>
+            </div>
+        </div>
+        <div class="border-t border-white/10">
+            <div
+                class="max-w-5xl mx-auto px-4 py-4 text-xs text-sage-200/70 flex flex-col sm:flex-row justify-between gap-2">
+                <span>© <span id="year"></span> Tepak Friendly. All rights reserved.</span>
+                <span>Bandung, Jawa Barat</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 6. MOBILE BOTTOM NAVIGATION -->
+    <nav aria-label="Navigasi Bawah Mobile"
+        class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur border-t border-forest-900/10 pb-[env(safe-area-inset-bottom)]">
+        <div class="grid grid-cols-4 h-16">
+            <a href="#home"
+                class="flex flex-col items-center justify-center gap-1 text-forest-900 font-semibold text-[11px]">
+                <i data-lucide="home" class="w-5 h-5"></i>
+                <span>Home</span>
+            </a>
+            <a href="#mabar"
+                class="flex flex-col items-center justify-center gap-1 text-charcoal-500 font-medium text-[11px]">
+                <i data-lucide="trophy" class="w-5 h-5"></i>
+                <span>Mabar</span>
+            </a>
+            <a href="#jajanan"
+                class="flex flex-col items-center justify-center gap-1 text-charcoal-500 font-medium text-[11px]">
+                <i data-lucide="utensils" class="w-5 h-5"></i>
+                <span>Jajanan</span>
+            </a>
+            <a href="https://instagram.com/tepakfriendly" target="_blank" rel="noopener noreferrer"
+                class="flex flex-col items-center justify-center gap-1 text-charcoal-500 font-medium text-[11px]">
+                <i data-lucide="instagram" class="w-5 h-5"></i>
+                <span>Instagram</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- D. REGISTRATION MODAL / BOTTOM SHEET (3 STEPS) -->
+    <div id="reg-modal"
+        class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/60 p-0 sm:p-4" role="dialog"
+        aria-modal="true" aria-labelledby="reg-modal-title">
+        <div class="w-full sm:max-w-md bg-white rounded-t-3xl sm:rounded-2xl max-h-[92vh] overflow-y-auto shadow-xl">
+            <!-- Modal Header -->
+            <div
+                class="sticky top-0 bg-white z-10 px-5 pt-4 pb-3 border-b border-forest-900/10 flex items-center justify-between">
+                <div>
+                    <p id="reg-step-label" class="text-[11px] font-semibold uppercase tracking-wider text-forest-700">
+                        Langkah 1 dari 3</p>
+                    <h3 id="reg-modal-title" class="font-display font-bold text-lg text-forest-900">Daftar Mabar</h3>
+                </div>
+                <button type="button" onclick="closeRegistrationModal()" aria-label="Tutup modal"
+                    class="w-9 h-9 rounded-full bg-cream-50 flex items-center justify-center text-charcoal-900">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-5 space-y-4">
+                <div id="reg-session-summary"
+                    class="p-3.5 rounded-xl bg-cream-50 border border-forest-900/10 text-xs space-y-1"></div>
+
+                <!-- STEP 1: Data Peserta & Voucher -->
+                <form id="step-1-form" onsubmit="goToStep2(event)" class="space-y-3.5">
+                    <div>
+                        <label for="input-nama" class="block text-xs font-semibold text-forest-900 mb-1">Nama
+                            Peserta</label>
+                        <input id="input-nama" type="text" required
+                            placeholder="Contoh: Syifa (atau: Syifa, Andi jika >1 orang)"
+                            class="w-full h-11 px-3.5 rounded-xl border border-forest-900/20 text-sm focus:outline-none focus:border-forest-900" />
+                        <p id="reg-slot-hint" class="text-[11px] text-charcoal-500 mt-1">Pisahkan dengan koma (,) jika
+                            mendaftarkan lebih dari 1 pemain.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label for="input-level" class="block text-xs font-semibold text-forest-900 mb-1">Level
+                                Main</label>
+                            <select id="input-level"
+                                class="w-full h-11 px-3 rounded-xl border border-forest-900/20 text-sm bg-white focus:outline-none focus:border-forest-900">
+                                <option value="Newbie / Beginner">Newbie / Beginner</option>
+                                <option value="Beginner - Intermediate">Beginner - Intermediate</option>
+                                <option value="Intermediate">Intermediate</option>
+                                <option value="Advance">Advance</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="input-email" class="block text-xs font-semibold text-forest-900 mb-1">Email
+                                (E-Ticket)</label>
+                            <input id="input-email" type="email" placeholder="nama@email.com"
+                                class="w-full h-11 px-3.5 rounded-xl border border-forest-900/20 text-sm focus:outline-none focus:border-forest-900" />
+                        </div>
+                    </div>
+
+                    <!-- Optional Voucher Check -->
+                    <div id="voucher-box">
+                        <label for="input-voucher" class="block text-xs font-semibold text-forest-900 mb-1">Kode Voucher
+                            (Opsional)</label>
+                        <div class="flex gap-2">
+                            <input id="input-voucher" type="text" placeholder="Masukkan kode voucher"
+                                class="flex-1 h-11 px-3.5 rounded-xl border border-forest-900/20 text-sm uppercase focus:outline-none focus:border-forest-900" />
+                            <button type="button" id="btn-cek-voucher" onclick="handleCheckVoucher()"
+                                class="h-11 px-4 rounded-xl bg-sage-200 text-forest-900 text-xs font-bold hover:bg-sage-100 transition">
+                                Cek
+                            </button>
+                        </div>
+                        <p id="voucher-feedback" class="hidden text-xs mt-1 font-medium"></p>
+                    </div>
+
+                    <p id="step-1-error" class="hidden text-xs text-red-600 font-medium"></p>
+
+                    <button type="submit"
+                        class="w-full h-12 rounded-xl bg-forest-900 text-white font-display font-bold text-sm hover:bg-forest-800 transition">
+                        Lanjut ke Ringkasan
+                    </button>
+                </form>
+
+                <!-- STEP 2: Order Summary -->
+                <div id="step-2-view" class="hidden space-y-4">
+                    <div class="rounded-xl border border-forest-900/10 p-4 space-y-2.5 text-sm">
+                        <div class="flex justify-between gap-2">
+                            <span class="text-charcoal-500">Peserta</span>
+                            <span id="summary-nama" class="font-semibold text-forest-900 text-right"></span>
+                        </div>
+                        <div class="flex justify-between gap-2">
+                            <span class="text-charcoal-500">Jumlah Pemain</span>
+                            <span id="summary-jumlah" class="font-semibold text-forest-900 tabular-nums"></span>
+                        </div>
+                        <div class="flex justify-between gap-2">
+                            <span class="text-charcoal-500">Subtotal HTM</span>
+                            <span id="summary-subtotal" class="font-medium text-charcoal-900 tabular-nums"></span>
+                        </div>
+                        <div id="summary-discount-row" class="hidden flex justify-between gap-2 text-forest-700">
+                            <span>Diskon Voucher</span>
+                            <span id="summary-discount" class="font-semibold tabular-nums"></span>
+                        </div>
+                        <div class="flex justify-between gap-2">
+                            <span class="text-charcoal-500">Kode Unik</span>
+                            <span id="summary-kode-unik" class="font-semibold text-forest-700">Otomatis (2 digit)</span>
+                        </div>
+                        <div class="pt-2.5 border-t border-forest-900/10 flex justify-between items-center">
+                            <span class="font-display font-bold text-forest-900">Estimasi Tagihan</span>
+                            <span id="summary-total"
+                                class="font-display font-extrabold text-lg text-forest-900 tabular-nums"></span>
+                        </div>
+                    </div>
+
+                    <p id="step-2-error" class="hidden text-xs text-red-600 font-medium"></p>
+
+                    <div class="flex gap-2.5">
+                        <button id="btn-back-step-1" type="button" onclick="showStep(1)"
+                            class="h-12 px-4 rounded-xl border border-forest-900/20 text-sm font-semibold text-forest-900">
+                            Kembali
+                        </button>
+                        <button id="btn-submit-reg" type="button" onclick="submitRegistration()"
+                            class="flex-1 h-12 rounded-xl bg-forest-900 text-white font-display font-bold text-sm hover:bg-forest-800 transition inline-flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed">
+                            <span id="submit-btn-text">Daftarkan Sekarang</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 3: Payment Instruction (Setelah tercatat di Data_Mabar & dapat Total Tagihan + Kode Unik dari Server) -->
+                <div id="step-3-view" class="hidden space-y-4">
+                    <div class="rounded-xl bg-sage-100 border border-forest-900/15 p-4 space-y-2.5 text-sm">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-forest-700">Pendaftaran
+                                Berhasil</span>
+                            <span
+                                class="px-2 py-0.5 rounded-full bg-sage-200 text-forest-900 text-[11px] font-bold">Slot
+                                Terkunci</span>
+                        </div>
+
+                        <div>
+                            <p class="text-xs text-charcoal-500">Total Transfer (Termasuk Kode Unik)</p>
+                            <div class="flex items-center justify-between gap-2 mt-0.5">
+                                <span id="payment-total"
+                                    class="font-display font-extrabold text-2xl text-forest-900 tabular-nums"></span>
+                                <button type="button" onclick="copyPaymentNominal()"
+                                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white text-forest-900 text-xs font-semibold border border-forest-900/15 active:scale-95">
+                                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                    <span id="copy-label">Salin Nominal</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <p id="payment-instruction-text" class="text-xs text-charcoal-500 leading-relaxed">
+                            Silakan scan QRIS di bawah ini dan transfer <strong>sesuai nominal tepat</strong> hingga 2
+                            digit terakhir agar admin mudah melakukan konfirmasi.
+                        </p>
+
+                        <div id="qris-wrapper" class="pt-1 flex justify-center">
+                            <img src="qris.png" alt="QRIS Pembayaran Tepak Friendly"
+                                class="w-48 h-48 object-contain rounded-xl bg-white p-2 border border-forest-900/10"
+                                onerror="this.style.display='none'" />
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="closeRegistrationModal()"
+                        class="w-full h-12 rounded-xl bg-forest-900 text-white font-display font-bold text-sm hover:bg-forest-800 transition">
+                        Selesai
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL ORDER JAJANAN (Terintegrasi dengan action: 'register_pesanan') -->
+    <div id="jajanan-modal"
+        class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/60 p-0 sm:p-4" role="dialog"
+        aria-modal="true">
+        <div class="w-full sm:max-w-md bg-white rounded-t-3xl sm:rounded-2xl max-h-[92vh] overflow-y-auto shadow-xl">
+            <div
+                class="sticky top-0 bg-white z-10 px-5 pt-4 pb-3 border-b border-forest-900/10 flex items-center justify-between">
+                <div>
+                    <p class="text-[11px] font-semibold uppercase tracking-wider text-forest-700">Order Lapak</p>
+                    <h3 id="jajanan-modal-title" class="font-display font-bold text-lg text-forest-900">Pesan Jajanan
+                    </h3>
+                </div>
+                <button type="button" onclick="closeJajananModal()" aria-label="Tutup modal jajanan"
+                    class="w-9 h-9 rounded-full bg-cream-50 flex items-center justify-center text-charcoal-900">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div id="jajanan-form-wrap" class="p-5 space-y-4">
+                <div id="jajanan-menu-list" class="space-y-2 max-h-60 overflow-y-auto pr-1"></div>
+
+                <div class="space-y-3 pt-2 border-t border-forest-900/10">
+                    <div>
+                        <label for="jajanan-pemesan" class="block text-xs font-semibold text-forest-900 mb-1">Nama
+                            Pemesan</label>
+                        <input id="jajanan-pemesan" type="text" required placeholder="Nama Anda di lapangan"
+                            class="w-full h-11 px-3.5 rounded-xl border border-forest-900/20 text-sm focus:outline-none focus:border-forest-900" />
+                    </div>
+
+                    <div>
+                        <label for="jajanan-note" class="block text-xs font-semibold text-forest-900 mb-1">Catatan
+                            (Opsional)</label>
+                        <input id="jajanan-note" type="text" placeholder="Contoh: Es sedikit / tanpa gula"
+                            class="w-full h-11 px-3.5 rounded-xl border border-forest-900/20 text-sm focus:outline-none focus:border-forest-900" />
+                    </div>
+
+                    <div class="flex items-center justify-between text-sm pt-1">
+                        <span class="text-charcoal-500">Subtotal Pesanan</span>
+                        <span id="jajanan-subtotal"
+                            class="font-display font-extrabold text-base text-forest-900 tabular-nums">Rp0</span>
+                    </div>
+
+                    <p id="jajanan-error" class="hidden text-xs text-red-600 font-medium"></p>
+
+                    <button id="btn-submit-jajanan" type="button" onclick="submitJajananOrder()"
+                        class="w-full h-12 rounded-xl bg-forest-900 text-white font-display font-bold text-sm hover:bg-forest-800 transition disabled:opacity-60">
+                        Kirim Pesanan
+                    </button>
+                </div>
+            </div>
+
+            <div id="jajanan-success-wrap" class="hidden p-5 space-y-4 text-center">
+                <div
+                    class="w-12 h-12 rounded-full bg-sage-200 text-forest-900 mx-auto flex items-center justify-center">
+                    <i data-lucide="check" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-display font-bold text-lg text-forest-900">Pesanan Jajanan Terkirim</h4>
+                <p class="text-xs text-charcoal-500">Total transfer termasuk kode unik:</p>
+                <p id="jajanan-final-total" class="font-display font-extrabold text-2xl text-forest-900 tabular-nums">
+                </p>
+                <img src="qris.png" alt="QRIS Pembayaran"
+                    class="w-44 h-44 mx-auto object-contain rounded-xl bg-cream-50 p-2 border border-forest-900/10"
+                    onerror="this.style.display='none'" />
+                <button type="button" onclick="closeJajananModal()"
+                    class="w-full h-11 rounded-xl bg-forest-900 text-white font-display font-semibold text-sm">Selesai</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * KONFIGURASI V2
+         * Secara otomatis membaca API_URL dari config.js jika ada, atau isi manual di bawah ini.
+         */
+        const CONFIG_V2 = {
+            API_URL: (typeof API_URL !== 'undefined' && API_URL) ? API_URL : ''
+        };
+
+        const appState = {
+            jadwal: [],
+            pemain: [],
+            jualan: [],
+            selectedSession: null,
+            validatedVoucher: null,
+            draftReg: null,
+            finalPaymentTotal: 0,
+            isSubmitting: false,
+            activeLapak: null,
+            lapakCart: {}
+        };
+
+        function parsePrice(raw) {
+            if (typeof raw === 'number') return isFinite(raw) ? raw : 0;
+            if (!raw) return 0;
+            const digits = String(raw).replace(/[^\d]/g, '');
+            return digits ? parseInt(digits, 10) : 0;
+        }
+
+        function parseQuota(raw) {
+            const n = parseInt(String(raw ?? '').replace(/[^\d]/g, ''), 10);
+            return Number.isFinite(n) && n > 0 ? n : null;
+        }
+
+        function formatRupiah(amount) {
+            return 'Rp ' + Number(amount || 0).toLocaleString('id-ID');
+        }
+
+        function formatDisplayDate(ymdStr) {
+            if (!ymdStr) return '-';
+            const parts = String(ymdStr).split('-');
+            if (parts.length !== 3) return ymdStr;
+            const d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+            if (isNaN(d.getTime())) return ymdStr;
+            return d.toLocaleDateString('id-ID', {
+                weekday: 'long',
+                day: 'numeric',
+                month: 'short',
+                year: 'numeric'
+            });
+        }
+
+        function escapeHtml(str) {
+            return String(str ?? '').replace(/[&<>"']/g, (m) => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[m]));
+        }
+
+        function escapeAttr(str) {
+            return escapeHtml(str).replace(/'/g, '&#39;');
+        }
+
+        // Parse format teks Menu_Jualan di sheet Data_Jualan: "📁 Kategori • Nama Item (Rp 15.000)"
+        function parseMenuJualan(rawText) {
+            const lines = String(rawText || '').split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+            const items = [];
+            let currentCategory = 'Menu';
+
+            lines.forEach((line) => {
+                if (line.startsWith('📁')) {
+                    currentCategory = line.replace(/^📁\s*/, '').trim();
+                    return;
+                }
+                const cleanLine = line.replace(/^[•\-*]\s*/, '').trim();
+                const priceMatch = cleanLine.match(/\((?:Rp\.?\s*)?([\d.,]+)\)\s*$/i);
+                const price = priceMatch ? parsePrice(priceMatch[1]) : 0;
+                const name = priceMatch ? cleanLine.replace(priceMatch[0], '').trim() : cleanLine;
+                if (name) {
+                    items.push({ category: currentCategory, name, price });
+                }
+            });
+            return items;
+        }
+
+        function renderSessions() {
+            const loadingEl = document.getElementById('sessions-loading');
+            const errorEl = document.getElementById('sessions-error');
+            const emptyEl = document.getElementById('sessions-empty');
+            const gridEl = document.getElementById('sessions-grid');
+            const countBadge = document.getElementById('session-count-badge');
+
+            loadingEl.classList.add('hidden');
+            errorEl.classList.add('hidden');
+            gridEl.innerHTML = '';
+
+            // Sesuai Code.gs: status 'Aktif' dan statusAcc !== 'Menunggu ACC'
+            const activeSessions = appState.jadwal.filter((j) => {
+                const st = String(j.status || '').trim().toLowerCase();
+                const acc = String(j.statusAcc || 'Disetujui').trim().toLowerCase();
+                return st === 'aktif' && acc !== 'menunggu acc';
+            });
+
+            if (!activeSessions.length) {
+                emptyEl.classList.remove('hidden');
+                countBadge.textContent = '0 sesi';
+                return;
+            }
+
+            emptyEl.classList.add('hidden');
+            countBadge.textContent = `${activeSessions.length} sesi aktif`;
+
+            activeSessions.forEach((s) => {
+                const quota = parseQuota(s.kuota);
+                const booked = Number(s.terisi) || 0;
+                const remaining = quota !== null ? Math.max(quota - booked, 0) : null;
+                const isFull = quota !== null && remaining === 0;
+                const price = parsePrice(s.htm);
+                const pct = quota ? Math.min(Math.round((booked / quota) * 100), 100) : 0;
+                const displayDate = formatDisplayDate(s.tanggal);
+
+                const card = document.createElement('article');
+                card.className = 'bg-white rounded-2xl overflow-hidden border border-forest-900/10 flex flex-col justify-between';
+                card.innerHTML = `
+          <div>
+            ${s.bannerUrl ? `
+              <div class="w-full h-36 bg-forest-900 overflow-hidden">
+                <img src="${escapeAttr(s.bannerUrl)}" alt="${escapeAttr(s.id)}" loading="lazy" class="w-full h-full object-cover" onerror="this.parentElement.style.display='none'" />
+              </div>
+            ` : ''}
+
+            <div class="p-4 sm:p-5 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider ${isFull ? 'bg-red-100 text-red-700' : 'bg-sage-200 text-forest-700'
+                    }">
+                  ${isFull ? 'FULL' : 'OPEN'}
+                </span>
+                <span class="text-xs font-medium text-charcoal-500">${escapeHtml(displayDate)}</span>
+              </div>
+
+              <div>
+                <h3 class="font-display font-bold text-lg text-forest-900 leading-snug">${escapeHtml(s.id)}</h3>
+                <div class="mt-1.5 space-y-1 text-xs sm:text-sm text-charcoal-500">
+                  <p class="flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-4 h-4 text-forest-700 shrink-0"></i>
+                    <span>${escapeHtml(s.infoRaw || '-')}</span>
+                  </p>
+                  <p class="flex items-center gap-1.5">
+                    <i data-lucide="clock" class="w-4 h-4 text-forest-700 shrink-0"></i>
+                    <span class="tabular-nums">${escapeHtml(s.jam || '-')}</span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-baseline justify-between pt-1">
+                <span class="text-xs text-charcoal-500">HTM / Peserta</span>
+                <span class="font-display font-extrabold text-base text-forest-900 tabular-nums">
+                  ${price === 0 ? 'Gratis' : formatRupiah(price)}
+                </span>
+              </div>
+
+              ${quota !== null ? `
+                <div class="space-y-1.5">
+                  <div class="flex justify-between text-xs tabular-nums">
+                    <span class="font-medium text-charcoal-900">${booked} / ${quota} peserta</span>
+                    <span class="font-semibold ${isFull ? 'text-red-600' : 'text-forest-700'}">
+                      ${isFull ? 'Slot penuh' : `Sisa ${remaining} slot`}
+                    </span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-cream-50 overflow-hidden">
+                    <div class="h-full rounded-full ${isFull ? 'bg-red-500' : 'bg-forest-800'}" style="width: ${pct}%"></div>
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+
+          <div class="px-4 pb-4 sm:px-5 sm:pb-5">
+            <button
+              type="button"
+              ${isFull ? 'disabled' : ''}
+              onclick="openRegistrationModal('${escapeAttr(s.id)}')"
+              class="w-full h-11 rounded-xl font-display font-bold text-sm transition ${isFull
+                        ? 'bg-cream-50 text-charcoal-500 cursor-not-allowed'
+                        : 'bg-forest-900 text-white hover:bg-forest-800 active:scale-[0.99]'
+                    }"
+            >
+              ${isFull ? 'SLOT PENUH' : 'DAFTAR'}
+            </button>
+          </div>
+        `;
+                gridEl.appendChild(card);
+            });
+
+            lucide.createIcons();
+        }
+
+        function renderJajanan() {
+            const emptyEl = document.getElementById('jajanan-empty');
+            const gridEl = document.getElementById('jajanan-grid');
+            gridEl.innerHTML = '';
+
+            const approvedLapak = appState.jualan.filter((item) =>
+                String(item.status || '').toLowerCase().includes('disetujui')
+            );
+
+            if (!approvedLapak.length) {
+                emptyEl.classList.remove('hidden');
+                return;
+            }
+
+            emptyEl.classList.add('hidden');
+            approvedLapak.forEach((lapak, idx) => {
+                const items = parseMenuJualan(lapak.menuJualan);
+                const previewItems = items.slice(0, 3);
+                const card = document.createElement('article');
+                card.className = 'bg-white rounded-2xl p-4 sm:p-5 border border-forest-900/10 flex flex-col justify-between gap-4';
+                card.innerHTML = `
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-sage-200 text-forest-700 text-[11px] font-bold">OPEN ORDER</span>
+              <span class="text-[11px] text-charcoal-500 truncate max-w-[140px]">${escapeHtml(lapak.jadwalId)}</span>
+            </div>
+            <h3 class="font-display font-bold text-base text-forest-900">${escapeHtml(lapak.namaPenjual)}</h3>
+            <ul class="space-y-1 text-xs text-charcoal-500">
+              ${previewItems.map(m => `
+                <li class="flex justify-between gap-2">
+                  <span class="truncate">${escapeHtml(m.name)}</span>
+                  <span class="font-semibold text-charcoal-900 tabular-nums shrink-0">${formatRupiah(m.price)}</span>
+                </li>
+              `).join('')}
+              ${items.length > 3 ? `<li class="text-[11px] text-forest-700 font-medium">+ ${items.length - 3} menu lainnya</li>` : ''}
+            </ul>
+          </div>
+          <button
+            type="button"
+            onclick="openJajananModal(${idx})"
+            class="w-full h-10 rounded-xl bg-forest-900 text-white font-display font-semibold text-xs hover:bg-forest-800 transition"
+          >
+            Pilih Menu & Pesan
+          </button>
+        `;
+                gridEl.appendChild(card);
+            });
+        }
+
+        function renderCommunityStats() {
+            const statsWrap = document.getElementById('community-stats');
+            const totalSesi = appState.jadwal.length;
+            const totalPesertaAktif = appState.pemain.filter((p) => {
+                const st = String(p.status || '').toLowerCase();
+                return st && !st.includes('dihapus') && !st.includes('expired');
+            }).length;
+
+            if (totalSesi === 0 && totalPesertaAktif === 0) {
+                statsWrap.classList.add('hidden');
+                return;
+            }
+
+            statsWrap.classList.remove('hidden');
+            statsWrap.innerHTML = `
+        <div class="bg-white rounded-2xl p-4 border border-forest-900/10">
+          <div class="font-display font-extrabold text-xl text-forest-900 tabular-nums">${totalSesi}</div>
+          <div class="text-xs text-charcoal-500 mt-0.5">Total Sesi</div>
+        </div>
+        <div class="bg-white rounded-2xl p-4 border border-forest-900/10">
+          <div class="font-display font-extrabold text-xl text-forest-900 tabular-nums">${totalPesertaAktif}</div>
+          <div class="text-xs text-charcoal-500 mt-0.5">Partisipasi Pemain</div>
+        </div>
+        <div class="col-span-2 sm:col-span-1 bg-white rounded-2xl p-4 border border-forest-900/10">
+          <div class="font-display font-extrabold text-xl text-forest-900">Bandung</div>
+          <div class="text-xs text-charcoal-500 mt-0.5">Base Komunitas</div>
+        </div>
+      `;
+        }
+
+        /* ================= REGISTRATION MODAL FLOW ================= */
+        function openRegistrationModal(jadwalId) {
+            const session = appState.jadwal.find((j) => String(j.id) === String(jadwalId));
+            if (!session) return;
+
+            const quota = parseQuota(session.kuota);
+            const remaining = quota !== null ? Math.max(quota - (Number(session.terisi) || 0), 0) : null;
+            if (quota !== null && remaining === 0) return;
+
+            appState.selectedSession = { ...session, remaining, htmNum: parsePrice(session.htm) };
+            appState.validatedVoucher = null;
+            appState.draftReg = null;
+
+            document.getElementById('step-1-form').reset();
+            document.getElementById('step-1-error').classList.add('hidden');
+            document.getElementById('step-2-error').classList.add('hidden');
+            document.getElementById('voucher-feedback').classList.add('hidden');
+
+            const displayDate = formatDisplayDate(session.tanggal);
+            document.getElementById('reg-session-summary').innerHTML = `
+        <div class="font-display font-bold text-sm text-forest-900">${escapeHtml(session.id)}</div>
+        <div class="text-charcoal-500">${escapeHtml(displayDate)} • ${escapeHtml(session.jam || '-')}</div>
+        <div class="text-charcoal-500">${escapeHtml(session.infoRaw || '-')} • <strong class="text-forest-900 tabular-nums">${appState.selectedSession.htmNum === 0 ? 'Gratis' : formatRupiah(appState.selectedSession.htmNum)}</strong></div>
+      `;
+
+            document.getElementById('reg-slot-hint').textContent = remaining !== null
+                ? `Sisa ${remaining} slot. Pisahkan dengan koma (,) jika daftar >1 orang.`
+                : 'Pisahkan dengan koma (,) jika daftar lebih dari 1 orang.';
+
+            const modal = document.getElementById('reg-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            showStep(1);
+            lucide.createIcons();
+        }
+
+        function closeRegistrationModal() {
+            const modal = document.getElementById('reg-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            appState.selectedSession = null;
+            appState.isSubmitting = false;
+        }
+
+        function showStep(step) {
+            const labels = {
+                1: 'Langkah 1 dari 3 • Data Peserta',
+                2: 'Langkah 2 dari 3 • Ringkasan',
+                3: 'Langkah 3 dari 3 • Pembayaran'
+            };
+            document.getElementById('reg-step-label').textContent = labels[step] || '';
+            document.getElementById('step-1-form').classList.toggle('hidden', step !== 1);
+            document.getElementById('step-2-view').classList.toggle('hidden', step !== 2);
+            document.getElementById('step-3-view').classList.toggle('hidden', step !== 3);
+        }
+
+        async function handleCheckVoucher() {
+            const kode = document.getElementById('input-voucher').value.trim().toUpperCase();
+            const nama = document.getElementById('input-nama').value.trim();
+            const email = document.getElementById('input-email').value.trim();
+            const fbEl = document.getElementById('voucher-feedback');
+            const btn = document.getElementById('btn-cek-voucher');
+
+            if (!kode) {
+                fbEl.textContent = 'Masukkan kode voucher terlebih dahulu.';
+                fbEl.className = 'text-xs mt-1 font-medium text-red-600';
+                fbEl.classList.remove('hidden');
+                return;
+            }
+
+            if (!CONFIG_V2.API_URL) {
+                fbEl.textContent = 'API_URL belum diatur untuk verifikasi voucher.';
+                fbEl.className = 'text-xs mt-1 font-medium text-red-600';
+                fbEl.classList.remove('hidden');
+                return;
+            }
+
+            btn.disabled = true;
+            btn.textContent = '...';
+
+            try {
+                const res = await fetch(CONFIG_V2.API_URL, {
+                    method: 'POST',
+                    body: JSON.stringify({ action: 'cek_voucher', kode, nama, email })
+                });
+                const json = await res.json();
+                if (json.status === 'success') {
+                    appState.validatedVoucher = json;
+                    const desc = json.tipe === 'persen' ? `Diskon ${json.nilai}%` : `Diskon ${formatRupiah(json.nilai)}`;
+                    fbEl.textContent = `Voucher valid: ${desc}`;
+                    fbEl.className = 'text-xs mt-1 font-semibold text-forest-700';
+                } else {
+                    appState.validatedVoucher = null;
+                    fbEl.textContent = json.message || 'Voucher tidak valid.';
+                    fbEl.className = 'text-xs mt-1 font-medium text-red-600';
+                }
+                fbEl.classList.remove('hidden');
+            } catch (e) {
+                fbEl.textContent = 'Gagal mengecek voucher.';
+                fbEl.className = 'text-xs mt-1 font-medium text-red-600';
+                fbEl.classList.remove('hidden');
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Cek';
+            }
+        }
+
+        function goToStep2(event) {
+            event.preventDefault();
+            const s = appState.selectedSession;
+            if (!s) return;
+
+            const namaRaw = document.getElementById('input-nama').value.trim();
+            const email = document.getElementById('input-email').value.trim();
+            const level = document.getElementById('input-level').value;
+            const voucher = document.getElementById('input-voucher').value.trim().toUpperCase();
+            const errEl = document.getElementById('step-1-error');
+
+            const listNama = namaRaw.split(',').map(n => n.trim()).filter(Boolean);
+            if (!listNama.length) {
+                errEl.textContent = 'Nama peserta wajib diisi.';
+                errEl.classList.remove('hidden');
+                return;
+            }
+
+            if (s.remaining !== null && listNama.length > s.remaining) {
+                errEl.textContent = `Jumlah nama (${listNama.length}) melebihi sisa slot (${s.remaining} slot).`;
+                errEl.classList.remove('hidden');
+                return;
+            }
+
+            errEl.classList.add('hidden');
+
+            const subtotal = s.htmNum * listNama.length;
+            let estimasiDiskon = 0;
+            if (appState.validatedVoucher && appState.validatedVoucher.kode === voucher) {
+                if (appState.validatedVoucher.tipe === 'persen') {
+                    estimasiDiskon = Math.round((appState.validatedVoucher.nilai / 100) * subtotal);
+                } else {
+                    estimasiDiskon = Math.min(subtotal, appState.validatedVoucher.nilai || 0);
+                }
+            }
+            const estimasiAkhir = Math.max(0, subtotal - estimasiDiskon);
+
+            const displayDate = formatDisplayDate(s.tanggal);
+            appState.draftReg = {
+                nama: listNama.join(', '),
+                level,
+                email,
+                jadwalId: s.id,
+                jadwalInfo: `${displayDate} - ${s.infoRaw} (${s.jam})`,
+                htm: s.htmNum,
+                voucher
+            };
+
+            document.getElementById('summary-nama').textContent = appState.draftReg.nama;
+            document.getElementById('summary-jumlah').textContent = `${listNama.length} orang`;
+            document.getElementById('summary-subtotal').textContent = formatRupiah(subtotal);
+
+            const discRow = document.getElementById('summary-discount-row');
+            if (estimasiDiskon > 0) {
+                discRow.classList.remove('hidden');
+                document.getElementById('summary-discount').textContent = `-${formatRupiah(estimasiDiskon)}`;
+            } else {
+                discRow.classList.add('hidden');
+            }
+
+            document.getElementById('summary-kode-unik').textContent = estimasiAkhir > 0 ? '+10 s/d 99 (dari sistem)' : 'Rp 0';
+            document.getElementById('summary-total').textContent = estimasiAkhir === 0 ? 'Gratis (Rp 0)' : `${formatRupiah(estimasiAkhir)} + kode unik`;
+
+            showStep(2);
+        }
+
+        async function submitRegistration() {
+            if (appState.isSubmitting || !appState.draftReg) return;
+            appState.isSubmitting = true;
+
+            const btn = document.getElementById('btn-submit-reg');
+            const btnText = document.getElementById('submit-btn-text');
+            const backBtn = document.getElementById('btn-back-step-1');
+            const errEl = document.getElementById('step-2-error');
+
+            errEl.classList.add('hidden');
+            btn.disabled = true;
+            backBtn.disabled = true;
+            btnText.textContent = 'Memproses...';
+
+            try {
+                if (!CONFIG_V2.API_URL) {
+                    throw new Error('API_URL belum diatur. Hubungkan URL Google Apps Script terlebih dahulu.');
+                }
+
+                const payload = {
+                    action: 'register',
+                    nama: appState.draftReg.nama,
+                    level: appState.draftReg.level,
+                    email: appState.draftReg.email,
+                    jadwalId: appState.draftReg.jadwalId,
+                    jadwalInfo: appState.draftReg.jadwalInfo,
+                    htm: appState.draftReg.htm,
+                    voucher: appState.draftReg.voucher
+                };
+
+                const res = await fetch(CONFIG_V2.API_URL, {
+                    method: 'POST',
+                    body: JSON.stringify(payload)
+                });
+                const json = await res.json();
+
+                if (json.status !== 'success') {
+                    throw new Error(json.message || 'Pendaftaran gagal diproses.');
+                }
+
+                // Kirim notifikasi Telegram server-side (non-blocking)
+                fetch(CONFIG_V2.API_URL, {
+                    method: 'POST',
+                    body: JSON.stringify({
+                        action: 'kirim_telegram_mabar',
+                        namaPemain: appState.draftReg.nama,
+                        jadwalInfo: appState.draftReg.jadwalInfo,
+                        totalTagihan: json.totalTagihan
+                    })
+                }).catch(() => { });
+
+                appState.finalPaymentTotal = Number(json.totalTagihan) || 0;
+                document.getElementById('payment-total').textContent = formatRupiah(appState.finalPaymentTotal);
+
+                const qrisWrap = document.getElementById('qris-wrapper');
+                const instrEl = document.getElementById('payment-instruction-text');
+                if (appState.finalPaymentTotal === 0) {
+                    qrisWrap.classList.add('hidden');
+                    instrEl.innerHTML = 'Sesi ini <strong>Gratis / Lunas Voucher</strong>. Status Anda langsung tercatat aktif di daftar peserta.';
+                } else {
+                    qrisWrap.classList.remove('hidden');
+                    instrEl.innerHTML = `Silakan transfer sesuai nominal tepat (termasuk kode unik <strong>${json.kodeUnik || ''}</strong>) melalui QRIS di bawah ini.`;
+                }
+
+                showStep(3);
+                lucide.createIcons();
+                initApp(); // Refresh kuota terbaru di belakang layar
+            } catch (err) {
+                errEl.textContent = err.message || 'Terjadi kendala saat mengirim pendaftaran.';
+                errEl.classList.remove('hidden');
+            } finally {
+                appState.isSubmitting = false;
+                btn.disabled = false;
+                backBtn.disabled = false;
+                btnText.textContent = 'Daftarkan Sekarang';
+            }
+        }
+
+        function copyPaymentNominal() {
+            navigator.clipboard?.writeText(String(appState.finalPaymentTotal)).then(() => {
+                const lbl = document.getElementById('copy-label');
+                if (lbl) {
+                    lbl.textContent = 'Tersalin!';
+                    setTimeout(() => { lbl.textContent = 'Salin Nominal'; }, 1800);
+                }
+            }).catch(() => { });
+        }
+
+        /* ================= JAJANAN MODAL FLOW ================= */
+        function openJajananModal(approvedIndex) {
+            const approvedLapak = appState.jualan.filter((item) =>
+                String(item.status || '').toLowerCase().includes('disetujui')
+            );
+            const lapak = approvedLapak[approvedIndex];
+            if (!lapak) return;
+
+            const items = parseMenuJualan(lapak.menuJualan);
+            appState.activeLapak = { ...lapak, items };
+            appState.lapakCart = {};
+
+            document.getElementById('jajanan-modal-title').textContent = lapak.namaPenjual;
+            document.getElementById('jajanan-form-wrap').classList.remove('hidden');
+            document.getElementById('jajanan-success-wrap').classList.add('hidden');
+            document.getElementById('jajanan-error').classList.add('hidden');
+            document.getElementById('jajanan-pemesan').value = '';
+            document.getElementById('jajanan-note').value = '';
+
+            const listEl = document.getElementById('jajanan-menu-list');
+            listEl.innerHTML = items.map((m, i) => `
+        <div class="p-3 rounded-xl bg-cream-50 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <div class="text-[10px] font-semibold uppercase text-forest-700">${escapeHtml(m.category)}</div>
+            <div class="text-sm font-semibold text-forest-900 truncate">${escapeHtml(m.name)}</div>
+            <div class="text-xs text-charcoal-500 tabular-nums">${formatRupiah(m.price)}</div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="updateJajananQty(${i}, -1)" class="w-8 h-8 rounded-lg bg-white border border-forest-900/15 font-bold text-forest-900">-</button>
+            <span id="qty-jajanan-${i}" class="w-5 text-center text-sm font-bold tabular-nums">0</span>
+            <button type="button" onclick="updateJajananQty(${i}, 1)" class="w-8 h-8 rounded-lg bg-forest-900 text-white font-bold">+</button>
+          </div>
+        </div>
+      `).join('');
+
+            updateJajananSubtotal();
+            const modal = document.getElementById('jajanan-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            lucide.createIcons();
+        }
+
+        function closeJajananModal() {
+            const modal = document.getElementById('jajanan-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            appState.activeLapak = null;
+        }
+
+        function updateJajananQty(idx, delta) {
+            const cur = appState.lapakCart[idx] || 0;
+            const next = Math.max(0, cur + delta);
+            appState.lapakCart[idx] = next;
+            const el = document.getElementById(`qty-jajanan-${idx}`);
+            if (el) el.textContent = next;
+            updateJajananSubtotal();
+        }
+
+        function updateJajananSubtotal() {
+            if (!appState.activeLapak) return;
+            let sum = 0;
+            appState.activeLapak.items.forEach((m, idx) => {
+                sum += (appState.lapakCart[idx] || 0) * m.price;
+            });
+            document.getElementById('jajanan-subtotal').textContent = formatRupiah(sum);
+        }
+
+        async function submitJajananOrder() {
+            if (!appState.activeLapak) return;
+            const namaPemesan = document.getElementById('jajanan-pemesan').value.trim();
+            const note = document.getElementById('jajanan-note').value.trim();
+            const errEl = document.getElementById('jajanan-error');
+            const btn = document.getElementById('btn-submit-jajanan');
+
+            const orderedParts = [];
+            let totalHarga = 0;
+
+            appState.activeLapak.items.forEach((m, idx) => {
+                const qty = appState.lapakCart[idx] || 0;
+                if (qty > 0) {
+                    orderedParts.push(`${m.name} (${qty}x)`);
+                    totalHarga += qty * m.price;
+                }
+            });
+
+            if (!namaPemesan) {
+                errEl.textContent = 'Nama pemesan wajib diisi.';
+                errEl.classList.remove('hidden');
+                return;
+            }
+            if (!orderedParts.length) {
+                errEl.textContent = 'Pilih minimal 1 menu jajanan.';
+                errEl.classList.remove('hidden');
+                return;
+            }
+
+            errEl.classList.add('hidden');
+            btn.disabled = true;
+            btn.textContent = 'Mengirim...';
+
+            const detailPesanan = note
+                ? `${orderedParts.join(', ')} | Note: "${note}"`
+                : orderedParts.join(', ');
+
+            try {
+                if (!CONFIG_V2.API_URL) {
+                    throw new Error('API_URL belum diatur.');
+                }
+
+                const res = await fetch(CONFIG_V2.API_URL, {
+                    method: 'POST',
+                    body: JSON.stringify({
+                        action: 'register_pesanan',
+                        namaPemesan,
+                        namaLapak: appState.activeLapak.namaPenjual,
+                        detailPesanan,
+                        totalHarga,
+                        jadwalId: appState.activeLapak.jadwalId,
+                        jadwalInfo: appState.activeLapak.jadwalInfo
+                    })
+                });
+                const json = await res.json();
+                if (json.status !== 'success') {
+                    throw new Error(json.message || 'Gagal mengirim pesanan jajanan.');
+                }
+
+                // Trigger Telegram Jualan server-side
+                fetch(CONFIG_V2.API_URL, {
+                    method: 'POST',
+                    body: JSON.stringify({
+                        action: 'kirim_telegram_jualan',
+                        namaLapak: appState.activeLapak.namaPenjual,
+                        namaPemesan,
+                        jadwalInfo: appState.activeLapak.jadwalInfo,
+                        detailPesanan,
+                        totalTagihan: json.totalTagihan
+                    })
+                }).catch(() => { });
+
+                document.getElementById('jajanan-final-total').textContent = formatRupiah(json.totalTagihan);
+                document.getElementById('jajanan-form-wrap').classList.add('hidden');
+                document.getElementById('jajanan-success-wrap').classList.remove('hidden');
+                lucide.createIcons();
+            } catch (err) {
+                errEl.textContent = err.message || 'Gagal mengirim pesanan.';
+                errEl.classList.remove('hidden');
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Kirim Pesanan';
+            }
+        }
+
+        async function initApp() {
+            document.getElementById('year').textContent = new Date().getFullYear();
+            lucide.createIcons();
+
+            const loadingEl = document.getElementById('sessions-loading');
+            const errorEl = document.getElementById('sessions-error');
+
+            loadingEl.classList.remove('hidden');
+            errorEl.classList.add('hidden');
+
+            if (!CONFIG_V2.API_URL) {
+                appState.jadwal = [];
+                appState.pemain = [];
+                appState.jualan = [];
+                renderSessions();
+                renderJajanan();
+                renderCommunityStats();
+                return;
+            }
+
+            try {
+                const res = await fetch(CONFIG_V2.API_URL);
+                if (!res.ok) throw new Error('Gagal terhubung ke server.');
+                const data = await res.json();
+
+                appState.jadwal = Array.isArray(data.jadwal) ? data.jadwal : [];
+                appState.pemain = Array.isArray(data.pemain) ? data.pemain : [];
+                appState.jualan = Array.isArray(data.jualan) ? data.jualan : [];
+
+                renderSessions();
+                renderJajanan();
+                renderCommunityStats();
+            } catch (err) {
+                loadingEl.classList.add('hidden');
+                document.getElementById('sessions-error-msg').textContent = err.message || 'Gagal memuat jadwal.';
+                errorEl.classList.remove('hidden');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', initApp);
+    </script>
+</body>
+
+</html>
